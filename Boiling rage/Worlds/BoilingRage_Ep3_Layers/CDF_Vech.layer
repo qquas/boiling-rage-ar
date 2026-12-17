@@ -79,6 +79,15 @@ Vehicle BTR_CDF_4 : "{52441D784D145D52}Prefabs/Vehicles/Wheeled/BTR70/BTR70_Ses_
   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
    m_sGroupName "CDF_4"
   }
+  SCR_UniversalInventoryStorageComponent "{59168B38F20DFF74}" {
+   MultiSlots {
+    MultiSlotConfiguration "{687924941DA9ED69}" {
+     SlotTemplate InventoryStorageSlot RPG22 {
+      Prefab ""
+     }
+    }
+   }
+  }
   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
    "faction affiliation" "CDF"
   }

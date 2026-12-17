@@ -1028,7 +1028,7 @@ $grp SCR_AIGroup : "{BDB3A23C547D7076}Prefabs/Groups/BLUFOR/Group_CDF_V2.et" {
    LL_GroupCallsign "{6B1F7EC776C07D93}" {
     m_iCompany 0
     m_iPlatoon 1
-    m_iSquad 3
+    m_iSquad 7
    }
   }
   coords 2510.576 194 5058.914

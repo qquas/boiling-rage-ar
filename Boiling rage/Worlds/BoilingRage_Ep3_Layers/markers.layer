@@ -3,6 +3,7 @@ $grp PolylineShapeEntity : "{572E4151F14515AC}Prefabs/Map/LL_MapPolyZone.et" {
   components {
    LL_MapZoneComponent "{699CA7457093C9DF}" {
     m_FillColor 0.502 0 0 1
+    m_OutlineColor 0.502 0 0 1
     m_fOutlineWidth 10
    }
   }
@@ -56,6 +57,7 @@ $grp PolylineShapeEntity : "{572E4151F14515AC}Prefabs/Map/LL_MapPolyZone.et" {
   components {
    LL_MapZoneComponent "{699CA7457093C9DF}" {
     m_FillColor 0 0.502 0.125 1
+    m_OutlineColor 0 0.502 0.125 1
     m_fOutlineWidth 7
    }
   }
