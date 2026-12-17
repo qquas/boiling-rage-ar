@@ -1,10 +1,22 @@
+Turret CDF_2_NSV : "{3EA26CFD7A202636}Prefabs/Weapons/Tripods/6T7/Tripod_6T7_NSV_SPP.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{6B233EAAC8FCEEFE}" {
+   m_sGroupName "CDF_2"
+  }
+  SCR_VehicleFactionAffiliationComponent "{59107AF83E654ABA}" {
+   "faction affiliation" "CDF"
+  }
+ }
+ coords 2574.363 194 5064.291
+ angles 0 58.718 0
+}
 $grp SCR_AIGroup : "{582FEEC55898E71D}Prefabs/Groups/BLUFOR/Group_CDF_V3.et" {
  CDF_3 {
   components {
    LL_GroupCallsign "{6B1F7EC78B29E74C}" {
     m_iCompany 0
     m_iPlatoon 1
-    m_iSquad 4
+    m_iSquad 5
    }
   }
   coords 2603.848 194 5080.917
@@ -14,7 +26,7 @@ $grp SCR_AIGroup : "{582FEEC55898E71D}Prefabs/Groups/BLUFOR/Group_CDF_V3.et" {
   components {
    LL_GroupCallsign "{6B1F7EC7CFB52D13}" {
     m_iCompany 0
-    m_iPlatoon 1
+    m_iPlatoon 0
     m_iSquad 0
    }
   }
@@ -29,7 +41,7 @@ $grp SCR_AIGroup : "{582FEEC55898E71D}Prefabs/Groups/BLUFOR/Group_CDF_V3.et" {
    LL_GroupCallsign "{6B1F7EC7A2FB361A}" {
     m_iCompany 0
     m_iPlatoon 1
-    m_iSquad 2
+    m_iSquad 3
    }
   }
   coords 2500.856 193.932 5080.869
@@ -38,6 +50,9 @@ $grp SCR_AIGroup : "{582FEEC55898E71D}Prefabs/Groups/BLUFOR/Group_CDF_V3.et" {
  CDF_7 {
   components {
    LL_GroupCallsign "{6B22E1005DB3D183}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 6
    }
   }
   coords 2468.441 193.687 5113.861
@@ -1002,7 +1017,7 @@ $grp SCR_AIGroup : "{BDB3A23C547D7076}Prefabs/Groups/BLUFOR/Group_CDF_V2.et" {
    LL_GroupCallsign "{6B1F7EC7950BB6E9}" {
     m_iCompany 0
     m_iPlatoon 1
-    m_iSquad 3
+    m_iSquad 2
    }
   }
   coords 2575.597 194 5068.033
@@ -1013,7 +1028,7 @@ $grp SCR_AIGroup : "{BDB3A23C547D7076}Prefabs/Groups/BLUFOR/Group_CDF_V2.et" {
    LL_GroupCallsign "{6B1F7EC776C07D93}" {
     m_iCompany 0
     m_iPlatoon 1
-    m_iSquad 5
+    m_iSquad 3
    }
   }
   coords 2510.576 194 5058.914
@@ -1037,7 +1052,7 @@ $grp SCR_AIGroup : "{D212806F66C330BF}Prefabs/Groups/BLUFOR/Group_CDF_US.et" {
    LL_GroupCallsign "{6B1F7EC76916621F}" {
     m_iCompany 0
     m_iPlatoon 2
-    m_iSquad 0
+    m_iSquad 1
    }
   }
   coords 3735.721 402.405 6001.174
@@ -1048,7 +1063,7 @@ $grp SCR_AIGroup : "{D212806F66C330BF}Prefabs/Groups/BLUFOR/Group_CDF_US.et" {
    LL_GroupCallsign "{6B1F7EC7513E0810}" {
     m_iCompany 0
     m_iPlatoon 2
-    m_iSquad 1
+    m_iSquad 2
    }
   }
   coords 3719.705 400.932 6019.15

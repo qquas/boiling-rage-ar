@@ -86,10 +86,6 @@ Vehicle BTR_CDF_4 : "{52441D784D145D52}Prefabs/Vehicles/Wheeled/BTR70/BTR70_Ses_
  coords 2477.899 194.068 5096.647
  angles 0 142.036 0
 }
-GenericEntity NSV_CDF2 : "{710697B3C5BE9AB8}Prefabs/Items/Equipment/Tripods/6T7/DeployablePreview_Tripod_6T7_NSV_Optic.et" {
- coords 2575.066 194 5063.653
- angles 0 56.81 0
-}
 $grp Vehicle : "{7F0CE77CBE1A1F65}Prefabs/Vehicles/Wheeled/M1240A1_MATV/M1240A1_MATV_Turret_Camo.et" {
  MATV_US1 {
   components {
