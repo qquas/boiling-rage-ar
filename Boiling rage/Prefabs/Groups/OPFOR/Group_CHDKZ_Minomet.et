@@ -1,0 +1,6 @@
+SCR_AIGroup : "{939301E15071D962}Prefabs/Groups/OPFOR/Group_CHDKZ.et" {
+ ID "0000000000000001"
+ m_aUnitPrefabSlots {
+  "{E07C00115C60CA20}Prefabs/Characters/Factions/OPFOR/CHDKZ/Character_CHDKZ_SL.et" "{CBDF3447DD700058}Prefabs/Characters/Factions/OPFOR/CHDKZ/Character_CHDKZ_SeniorRiffleman.et"
+ }
+}

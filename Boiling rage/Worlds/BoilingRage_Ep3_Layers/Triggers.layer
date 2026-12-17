@@ -1,0 +1,135 @@
+PolylineShapeEntity Railway_Trigger {
+ coords 2441.103 187.713 5143.091
+ Points {
+  ShapePoint "{6B2316ED0B28E80A}" {
+   Position -0.054 -0.027 0.426
+  }
+  ShapePoint "{6B2316ED0B293E75}" {
+   Position 4.98 -0.057 1.127
+  }
+  ShapePoint "{6B2316ECF18FC25B}" {
+   Position 45.524 0.078 5.518
+  }
+  ShapePoint "{6B2316ECF5CE7855}" {
+   Position 112.716 6.287 -83.015
+  }
+  ShapePoint "{6B2316ECF91D0957}" {
+   Position 60.422 6.287 -124.695
+  }
+  ShapePoint "{6B2316ECFF233E1C}" {
+   Position 22.024 5.325 -77.031
+  }
+  ShapePoint "{6B2316ECFFACB2DC}" {
+   Position 14.676 5.361 -67.252
+  }
+  ShapePoint "{6B2316ECFCA8C951}" {
+   Position 8.811 4.704 -57.086
+  }
+  ShapePoint "{6B2316ECE275A2BD}" {
+   Position 3.779 4.152 -45.033
+  }
+  ShapePoint "{6B2316ECE2AB5509}" {
+   Position 0.172 3.975 -32.914
+  }
+  ShapePoint "{6B2316ECE05F4CC6}" {
+   Position -1.521 2.366 -13.126
+  }
+  ShapePoint "{6B2316ECE117F10F}" {
+   Position -0.31 -0.028 0.446
+  }
+ }
+ IsClosed 1
+}
+GenericEntity TriggerCapture : "{0966A23E54B971A6}Prefabs/Triggers/LL_Trigger_ZoneCapture.et" {
+ components {
+  LL_TriggerZoneCapture "{69BB4EC6DDE48C6F}" {
+   m_sMessage "Бойцы ЧДКЗ захватили железную дорогу"
+   m_sZoneEntityName "Railway_Trigger"
+   m_sZoneDisplayName "Железная дорога"
+   m_sAttackerFaction "CHDKZ"
+   m_sDefenderFaction "CDF"
+   m_aFlagNames {
+    "Flag_1"
+    "Flag_2"
+    "Flag_3"
+   }
+   m_aConditions {
+    LL_TriggerFactionCondition "{69BD22C0D8849EA6}" {
+     m_sFaction "CHDKZ"
+     m_sVersusFaction "CDF"
+    }
+    LL_TriggerFactionCondition "{69BD22C261674367}" {
+     m_sFaction "CHDKZ"
+     m_fVersusMultiplier 0
+    }
+   }
+  }
+ }
+ coords 2467.424 192.217 5029.587
+}
+$grp GenericEntity : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss.et" {
+ CHDKZLoss {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Бойцы ЧДКЗ понесли критические потери."
+    m_sFactionKey "CHDKZ"
+    m_iThreshold 5
+   }
+  }
+  coords 2465.458 193.742 5101.521
+ }
+ CDFLoss {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Бойцы ЧСО понесли критические потери"
+    m_sFactionKey "CDF"
+    m_iThreshold 5
+   }
+  }
+  coords 2463.603 193.744 5098.115
+ }
+}
+GenericEntity MissionTimer : "{41A08F78A490DA42}Prefabs/Triggers/LL_Trigger_MissionEndTimer.et" {
+ components {
+  LL_TriggerMissionEndTimer "{69BD22C4CE5A4300}" {
+   m_sMessage "Бойцы ЧДКЗ не успели захватить железную дорогу."
+   m_iSeconds 4800
+  }
+ }
+ coords 2461.038 193.734 5097.564
+}
+$grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et" {
+ CHDKZSupermacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Бойцы ЧДКЗ получили численное превосходство над ЧСО."
+    m_sFactionKey "CHDKZ"
+    m_sVersusFaction "CDF"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 2438.752 189.904 5095.386
+ }
+ CDFSupermacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "Бойцы ЧСО получили численное превосходство над ЧДКЗ."
+    m_sFactionKey "CDF"
+    m_sVersusFaction "CHDKZ"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 2436.765 189.913 5100.027
+ }
+}
+$grp GenericEntity : "{8C5EB89AA51483A4}Prefabs/Structures/Military/Flags/FlagPole_02/LL_FlagPole.et" {
+ Flag_1 {
+  coords 2482.904 203.587 5120.296
+ }
+ Flag_2 {
+  coords 2465.773 203.587 5131.452
+ }
+ Flag_3 {
+  coords 2484.378 202.649 5047.312
+ }
+}

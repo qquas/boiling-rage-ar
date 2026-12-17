@@ -1,0 +1,139 @@
+SCR_AIGroup ChDKZ_5 : "{3F4E59D25508E595}Prefabs/Groups/OPFOR/Group_CHDKZ_V2.et" {
+ components {
+  LL_GroupCallsign "{6B1D2D5B9165B204}" {
+   m_iCompany 0
+   m_iPlatoon 2
+   m_iSquad 1
+  }
+ }
+ coords 11206.728 77.031 6545.843
+ angles 0 -2.238 0
+}
+$grp SCR_AIGroup : "{50EF7B8167B6A55C}Prefabs/Groups/OPFOR/Group_CHDKZ_RU.et" {
+ RU_1 {
+  components {
+   LL_GroupCallsign "{6B1D2D5F75EC1D23}" {
+    m_iCompany 0
+    m_iPlatoon 3
+    m_iSquad 0
+   }
+  }
+  coords 8570.432 202.659 13945.231
+  angles 0 -134.278 0
+ }
+ RU_2 {
+  components {
+   LL_GroupCallsign "{6B1D2D5F7C2AA495}" {
+    m_iCompany 0
+    m_iPlatoon 3
+    m_iSquad 1
+   }
+  }
+  coords 8529.968 204.666 13992.57
+  angles 0 -132.307 0
+ }
+}
+$grp SCR_AIGroup : "{531A6D32E9CC6ABB}Prefabs/Groups/OPFOR/Group_CHDKZ_V1.et" {
+ ChDKZ_2 {
+  components {
+   LL_GroupCallsign "{6B1D2D5BCEF6E15B}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 1
+   }
+  }
+  coords 11415.176 67.453 6573.474
+  angles 0 166.472 0
+ }
+ ChDKZ_3 {
+  components {
+   LL_GroupCallsign "{6B1D2D5BB7199B11}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 2
+   }
+  }
+  coords 11458.812 67 6588.195
+  angles 0 161.497 0
+ }
+ ChDKZ_4 {
+  components {
+   LL_GroupCallsign "{6B1D2D5BBEF91579}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 3
+   }
+  }
+  coords 11492.921 66.969 6597.025
+  angles 0 171.794 0
+ }
+}
+$grp SCR_AIGroup : "{839786E246153161}Prefabs/Groups/OPFOR/Group_CHDKZ_Minomet.et" {
+ ChDKZ_8 {
+  components {
+   LL_GroupCallsign "{6B1EDB29D60DCB95}" {
+    m_iCompany 0
+    m_iPlatoon 4
+    m_iSquad 0
+   }
+  }
+  coords 11349.444 80 6634.896
+  angles 0 161.393 0
+  m_aUnitPrefabSlots +{
+   "{CBDF3447DD700058}Prefabs/Characters/Factions/OPFOR/CHDKZ/Character_CHDKZ_SeniorRiffleman.et"
+  }
+ }
+ ChDKZ_9 {
+  components {
+   LL_GroupCallsign "{6B1EDB29DDA733A2}" {
+    m_iCompany 0
+    m_iPlatoon 4
+    m_iSquad 1
+   }
+  }
+  coords 11318.418 71.931 6561.23
+  angles 0 -13.811 0
+  m_aUnitPrefabSlots +{
+   "{CBDF3447DD700058}Prefabs/Characters/Factions/OPFOR/CHDKZ/Character_CHDKZ_SeniorRiffleman.et"
+  }
+ }
+}
+SCR_AIGroup ChDKZ_1 : "{B1328255B92FB965}Prefabs/Groups/OPFOR/Group_CHDKZ_HQ.et" {
+ components {
+  LL_GroupCallsign "{6B1EDB29FEAE1AA5}" {
+   m_iCompany 0
+   m_iPlatoon 0
+   m_iSquad 0
+  }
+ }
+ coords 11310.174 80 6627.007
+ angles 0 164.672 0
+ m_aUnitPrefabSlots {
+  "{E07C00115C60CA20}Prefabs/Characters/Factions/OPFOR/CHDKZ/Character_CHDKZ_SL.et"
+  "{CBDF3447DD700058}Prefabs/Characters/Factions/OPFOR/CHDKZ/Character_CHDKZ_SeniorRiffleman.et"
+ }
+}
+$grp SCR_AIGroup : "{DAD2152B59ED72FE}Prefabs/Groups/OPFOR/Group_CHDKZ_V3.et" {
+ ChDKZ_6 {
+  components {
+   LL_GroupCallsign "{6B1D2D5B9C458E4C}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 2
+   }
+  }
+  coords 11257.462 77.016 6543.549
+  angles 0 3.152 0
+ }
+ ChDKZ_7 {
+  components {
+   LL_GroupCallsign "{6B1D2D5B8F3D0D86}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 3
+   }
+  }
+  coords 11194.941 77.566 6601.007
+  angles 0 35.124 0
+ }
+}

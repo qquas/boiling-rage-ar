@@ -1,0 +1,1057 @@
+$grp SCR_AIGroup : "{582FEEC55898E71D}Prefabs/Groups/BLUFOR/Group_CDF_V3.et" {
+ CDF_3 {
+  components {
+   LL_GroupCallsign "{6B1F7EC78B29E74C}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 4
+   }
+  }
+  coords 2603.848 194 5080.917
+  angles 0 -126.192 0
+ }
+ CDF_1 {
+  components {
+   LL_GroupCallsign "{6B1F7EC7CFB52D13}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 0
+   }
+  }
+  coords 2474.078 193.701 5115.568
+  angles 0 172.298 0
+  m_aUnitPrefabSlots {
+   "{CFCEA25D75E8250B}Prefabs/Characters/Factions/BLUFOR/CDF/Character_CDF_SL.et"
+  }
+ }
+ CDF_5 {
+  components {
+   LL_GroupCallsign "{6B1F7EC7A2FB361A}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 2
+   }
+  }
+  coords 2500.856 193.932 5080.869
+  angles 0 -128.116 0
+ }
+ CDF_7 {
+  components {
+   LL_GroupCallsign "{6B22E1005DB3D183}" {
+   }
+  }
+  coords 2468.441 193.687 5113.861
+  angles 0 174.425 0
+ }
+}
+$grp GenericEntity : "{7433217EABBC8738}Prefabs/Props/Military/AmmoBoxes/US/EquipmentBoxWooden_Ammunition_01_CDF.et" {
+ CDF_7_Ammo {
+  components {
+   SCR_DestructionMultiPhaseComponent "{58F89684469E44B1}" {
+    Enabled 1
+   }
+   SCR_SoundDataComponent "{5C53391603B5CF41}" {
+    Enabled 1
+   }
+   SCR_UniversalInventoryStorageComponent "{5476A2F100DF4EFF}" {
+    Enabled 1
+    MultiSlots {
+     MultiSlotConfiguration "{6B22E11FC7FB88F2}" {
+      SlotTemplate InventoryStorageSlot bandages {
+       Prefab "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FC448E935}" {
+      SlotTemplate InventoryStorageSlot tourn {
+       Prefab "{D70216B1B2889129}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_US_01.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FC5AB7229}" {
+      SlotTemplate InventoryStorageSlot morph {
+       Prefab "{3238FC0BDB67AA78}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01_base.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCA1E7DE9}" {
+      SlotTemplate InventoryStorageSlot grenade {
+       Prefab "{E8F00BF730225B00}Prefabs/Weapons/Grenades/Grenade_M67.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCAD4361B}" {
+      SlotTemplate InventoryStorageSlot smoke {
+       Prefab "{9DB69176CEF0EE97}Prefabs/Weapons/Grenades/Smoke_ANM8HC.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCC3640E9}" {
+      SlotTemplate InventoryStorageSlot ak545 {
+       Prefab "{BBB50A815A2F916C}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Ball.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCCD13C2C}" {
+      SlotTemplate InventoryStorageSlot ak545t {
+       Prefab "{6CDBE8F62BD278D6}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Tracer.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCD851A5F}" {
+      SlotTemplate InventoryStorageSlot pmag {
+       Prefab "{6AC2FD48C0F5E3C6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB212B998}" {
+      SlotTemplate InventoryStorageSlot pmagt {
+       Prefab "{DCBD1BE03A929CF7}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M856_Tracer.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB2AA9A6E}" {
+      SlotTemplate InventoryStorageSlot pk {
+       Prefab "{A6737DA00653A39C}Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_Ball.et"
+      }
+      NumSlots 15
+     }
+     MultiSlotConfiguration "{6B22E11FB326E643}" {
+      SlotTemplate InventoryStorageSlot pkt {
+       Prefab "{BEEA49E27174B224}Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_Tracer.et"
+      }
+      NumSlots 15
+     }
+     MultiSlotConfiguration "{6B22E11FB043269F}" {
+      SlotTemplate InventoryStorageSlot svd {
+       Prefab "{1F9F751F318EBEB0}Prefabs/Weapons/Magazines/Magazine_762x54_SVD_10rnd_7N14.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB7565129}" {
+      SlotTemplate InventoryStorageSlot vog {
+       Prefab "{5375FA7CB1F68573}Prefabs/Weapons/Ammo/Ammo_Grenade_HE_M406.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB7F1B413}" {
+      SlotTemplate InventoryStorageSlot rpg7snar {
+       Prefab "{609E216CBF8D0B68}Prefabs/Weapons/Ammo/Ammo_Rocket_PG7VL.et"
+      }
+      NumSlots 2
+     }
+     MultiSlotConfiguration "{6B22E11FBA03C3C4}" {
+      SlotTemplate InventoryStorageSlot rpo {
+       Prefab "{3F38EE51E904AE5B}Prefabs/Weapons/Launchers/RPOA/Launcher_RPOA.et"
+      }
+     }
+     MultiSlotConfiguration "{6B22E11FBB1A8360}" {
+      SlotTemplate InventoryStorageSlot rpg {
+       Prefab "{722CE6FEC39EE896}Prefabs/Weapons/Launchers/RPG22/Launcher_RPG22.et"
+      }
+      NumSlots 2
+     }
+    }
+   }
+   ActionsManagerComponent "{5476B36C403D4CC0}" {
+    Enabled 1
+   }
+   RplComponent "{5476B36C54387F41}" {
+    Enabled 1
+   }
+  }
+  coords 2470.003 193.719 5113.777
+  angles 0 -6.399 0
+ }
+ CDF_7_Ammo_Ags {
+  components {
+   SCR_DestructionMultiPhaseComponent "{58F89684469E44B1}" {
+    Enabled 1
+   }
+   SCR_SoundDataComponent "{5C53391603B5CF41}" {
+    Enabled 1
+   }
+   SCR_UniversalInventoryStorageComponent "{5476A2F100DF4EFF}" {
+    Enabled 1
+    MultiSlots {
+     MultiSlotConfiguration "{6B22E11E6BD6B513}" {
+      SlotTemplate InventoryStorageSlot VOG {
+       Prefab "{1085CCC052C7F50D}Prefabs/Weapons/Magazines/AGS-17/Magazine_30mm_AGS17_29rnd_VOG17M.et"
+      }
+      NumSlots 5
+     }
+    }
+   }
+   ActionsManagerComponent "{5476B36C403D4CC0}" {
+    Enabled 1
+   }
+   RplComponent "{5476B36C54387F41}" {
+    Enabled 1
+   }
+  }
+  coords 2471.266 193.722 5113.967
+  angles 0 -6.595 0
+ }
+ CDF_4_Ammo {
+  components {
+   SCR_DestructionMultiPhaseComponent "{58F89684469E44B1}" {
+    Enabled 1
+   }
+   SCR_SoundDataComponent "{5C53391603B5CF41}" {
+    Enabled 1
+   }
+   SCR_UniversalInventoryStorageComponent "{5476A2F100DF4EFF}" {
+    Enabled 1
+    MultiSlots {
+     MultiSlotConfiguration "{6B22E11FC7FB88F2}" {
+      SlotTemplate InventoryStorageSlot bandages {
+       Prefab "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FC448E935}" {
+      SlotTemplate InventoryStorageSlot tourn {
+       Prefab "{D70216B1B2889129}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_US_01.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FC5AB7229}" {
+      SlotTemplate InventoryStorageSlot morph {
+       Prefab "{3238FC0BDB67AA78}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01_base.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCA1E7DE9}" {
+      SlotTemplate InventoryStorageSlot grenade {
+       Prefab "{E8F00BF730225B00}Prefabs/Weapons/Grenades/Grenade_M67.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCAD4361B}" {
+      SlotTemplate InventoryStorageSlot smoke {
+       Prefab "{9DB69176CEF0EE97}Prefabs/Weapons/Grenades/Smoke_ANM8HC.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCC3640E9}" {
+      SlotTemplate InventoryStorageSlot ak545 {
+       Prefab "{BBB50A815A2F916C}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Ball.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCCD13C2C}" {
+      SlotTemplate InventoryStorageSlot ak545t {
+       Prefab "{6CDBE8F62BD278D6}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Tracer.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCD851A5F}" {
+      SlotTemplate InventoryStorageSlot pmag {
+       Prefab "{6AC2FD48C0F5E3C6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB212B998}" {
+      SlotTemplate InventoryStorageSlot pmagt {
+       Prefab "{DCBD1BE03A929CF7}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M856_Tracer.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB2AA9A6E}" {
+      SlotTemplate InventoryStorageSlot pk {
+       Prefab "{A6737DA00653A39C}Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_Ball.et"
+      }
+      NumSlots 15
+     }
+     MultiSlotConfiguration "{6B22E11FB326E643}" {
+      SlotTemplate InventoryStorageSlot pkt {
+       Prefab "{BEEA49E27174B224}Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_Tracer.et"
+      }
+      NumSlots 15
+     }
+     MultiSlotConfiguration "{6B22E11FB043269F}" {
+      SlotTemplate InventoryStorageSlot svd {
+       Prefab "{1F9F751F318EBEB0}Prefabs/Weapons/Magazines/Magazine_762x54_SVD_10rnd_7N14.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB7565129}" {
+      SlotTemplate InventoryStorageSlot vog {
+       Prefab "{5375FA7CB1F68573}Prefabs/Weapons/Ammo/Ammo_Grenade_HE_M406.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB7F1B413}" {
+      SlotTemplate InventoryStorageSlot rpg7snar {
+       Prefab "{609E216CBF8D0B68}Prefabs/Weapons/Ammo/Ammo_Rocket_PG7VL.et"
+      }
+      NumSlots 2
+     }
+     MultiSlotConfiguration "{6B22E11FBA03C3C4}" {
+      SlotTemplate InventoryStorageSlot rpo {
+       Prefab "{3F38EE51E904AE5B}Prefabs/Weapons/Launchers/RPOA/Launcher_RPOA.et"
+      }
+     }
+     MultiSlotConfiguration "{6B22E11FBB1A8360}" {
+      SlotTemplate InventoryStorageSlot rpg {
+       Prefab "{722CE6FEC39EE896}Prefabs/Weapons/Launchers/RPG22/Launcher_RPG22.et"
+      }
+     }
+    }
+   }
+   ActionsManagerComponent "{5476B36C403D4CC0}" {
+    Enabled 1
+   }
+   RplComponent "{5476B36C54387F41}" {
+    Enabled 1
+   }
+  }
+  coords 2487.681 194.125 5097.951
+  angles 0 52.131 0
+ }
+ CDF_5_Ammo {
+  components {
+   SCR_DestructionMultiPhaseComponent "{58F89684469E44B1}" {
+    Enabled 1
+   }
+   SCR_SoundDataComponent "{5C53391603B5CF41}" {
+    Enabled 1
+   }
+   SCR_UniversalInventoryStorageComponent "{5476A2F100DF4EFF}" {
+    Enabled 1
+    MultiSlots {
+     MultiSlotConfiguration "{6B22E11FC7FB88F2}" {
+      SlotTemplate InventoryStorageSlot bandages {
+       Prefab "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FC448E935}" {
+      SlotTemplate InventoryStorageSlot tourn {
+       Prefab "{D70216B1B2889129}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_US_01.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FC5AB7229}" {
+      SlotTemplate InventoryStorageSlot morph {
+       Prefab "{3238FC0BDB67AA78}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01_base.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCA1E7DE9}" {
+      SlotTemplate InventoryStorageSlot grenade {
+       Prefab "{E8F00BF730225B00}Prefabs/Weapons/Grenades/Grenade_M67.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCAD4361B}" {
+      SlotTemplate InventoryStorageSlot smoke {
+       Prefab "{9DB69176CEF0EE97}Prefabs/Weapons/Grenades/Smoke_ANM8HC.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCC3640E9}" {
+      SlotTemplate InventoryStorageSlot ak545 {
+       Prefab "{BBB50A815A2F916C}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Ball.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCCD13C2C}" {
+      SlotTemplate InventoryStorageSlot ak545t {
+       Prefab "{6CDBE8F62BD278D6}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Tracer.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCD851A5F}" {
+      SlotTemplate InventoryStorageSlot pmag {
+       Prefab "{6AC2FD48C0F5E3C6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB212B998}" {
+      SlotTemplate InventoryStorageSlot pmagt {
+       Prefab "{DCBD1BE03A929CF7}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M856_Tracer.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB2AA9A6E}" {
+      SlotTemplate InventoryStorageSlot pk {
+       Prefab "{A6737DA00653A39C}Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_Ball.et"
+      }
+      NumSlots 15
+     }
+     MultiSlotConfiguration "{6B22E11FB326E643}" {
+      SlotTemplate InventoryStorageSlot pkt {
+       Prefab "{BEEA49E27174B224}Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_Tracer.et"
+      }
+      NumSlots 15
+     }
+     MultiSlotConfiguration "{6B22E11FB043269F}" {
+      SlotTemplate InventoryStorageSlot svd {
+       Prefab "{1F9F751F318EBEB0}Prefabs/Weapons/Magazines/Magazine_762x54_SVD_10rnd_7N14.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB7565129}" {
+      SlotTemplate InventoryStorageSlot vog {
+       Prefab "{5375FA7CB1F68573}Prefabs/Weapons/Ammo/Ammo_Grenade_HE_M406.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB7F1B413}" {
+      SlotTemplate InventoryStorageSlot rpg7snar {
+       Prefab "{609E216CBF8D0B68}Prefabs/Weapons/Ammo/Ammo_Rocket_PG7VL.et"
+      }
+      NumSlots 2
+     }
+     MultiSlotConfiguration "{6B22E11FBA03C3C4}" {
+      SlotTemplate InventoryStorageSlot rpo {
+       Prefab "{3F38EE51E904AE5B}Prefabs/Weapons/Launchers/RPOA/Launcher_RPOA.et"
+      }
+     }
+     MultiSlotConfiguration "{6B22E11FBB1A8360}" {
+      SlotTemplate InventoryStorageSlot rpg {
+       Prefab "{722CE6FEC39EE896}Prefabs/Weapons/Launchers/RPG22/Launcher_RPG22.et"
+      }
+     }
+    }
+   }
+   ActionsManagerComponent "{5476B36C403D4CC0}" {
+    Enabled 1
+   }
+   RplComponent "{5476B36C54387F41}" {
+    Enabled 1
+   }
+  }
+  coords 2501.962 193.907 5079.146
+  angles 0 53.535 0
+ }
+ CDF_6_Ammo {
+  components {
+   SCR_DestructionMultiPhaseComponent "{58F89684469E44B1}" {
+    Enabled 1
+   }
+   SCR_SoundDataComponent "{5C53391603B5CF41}" {
+    Enabled 1
+   }
+   SCR_UniversalInventoryStorageComponent "{5476A2F100DF4EFF}" {
+    Enabled 1
+    MultiSlots {
+     MultiSlotConfiguration "{6B22E11FC7FB88F2}" {
+      SlotTemplate InventoryStorageSlot bandages {
+       Prefab "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FC448E935}" {
+      SlotTemplate InventoryStorageSlot tourn {
+       Prefab "{D70216B1B2889129}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_US_01.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FC5AB7229}" {
+      SlotTemplate InventoryStorageSlot morph {
+       Prefab "{3238FC0BDB67AA78}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01_base.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCA1E7DE9}" {
+      SlotTemplate InventoryStorageSlot grenade {
+       Prefab "{E8F00BF730225B00}Prefabs/Weapons/Grenades/Grenade_M67.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCAD4361B}" {
+      SlotTemplate InventoryStorageSlot smoke {
+       Prefab "{9DB69176CEF0EE97}Prefabs/Weapons/Grenades/Smoke_ANM8HC.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCC3640E9}" {
+      SlotTemplate InventoryStorageSlot ak545 {
+       Prefab "{BBB50A815A2F916C}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Ball.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCCD13C2C}" {
+      SlotTemplate InventoryStorageSlot ak545t {
+       Prefab "{6CDBE8F62BD278D6}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Tracer.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCD851A5F}" {
+      SlotTemplate InventoryStorageSlot pmag {
+       Prefab "{6AC2FD48C0F5E3C6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB212B998}" {
+      SlotTemplate InventoryStorageSlot pmagt {
+       Prefab "{DCBD1BE03A929CF7}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M856_Tracer.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB2AA9A6E}" {
+      SlotTemplate InventoryStorageSlot pk {
+       Prefab "{A6737DA00653A39C}Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_Ball.et"
+      }
+      NumSlots 15
+     }
+     MultiSlotConfiguration "{6B22E11FB326E643}" {
+      SlotTemplate InventoryStorageSlot pkt {
+       Prefab "{BEEA49E27174B224}Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_Tracer.et"
+      }
+      NumSlots 15
+     }
+     MultiSlotConfiguration "{6B22E11FB043269F}" {
+      SlotTemplate InventoryStorageSlot svd {
+       Prefab "{1F9F751F318EBEB0}Prefabs/Weapons/Magazines/Magazine_762x54_SVD_10rnd_7N14.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB7565129}" {
+      SlotTemplate InventoryStorageSlot vog {
+       Prefab "{5375FA7CB1F68573}Prefabs/Weapons/Ammo/Ammo_Grenade_HE_M406.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB7F1B413}" {
+      SlotTemplate InventoryStorageSlot rpg7snar {
+       Prefab "{609E216CBF8D0B68}Prefabs/Weapons/Ammo/Ammo_Rocket_PG7VL.et"
+      }
+      NumSlots 2
+     }
+     MultiSlotConfiguration "{6B22E11FBA03C3C4}" {
+      SlotTemplate InventoryStorageSlot rpo {
+       Prefab "{3F38EE51E904AE5B}Prefabs/Weapons/Launchers/RPOA/Launcher_RPOA.et"
+      }
+     }
+     MultiSlotConfiguration "{6B22E11FBB1A8360}" {
+      SlotTemplate InventoryStorageSlot rpg {
+       Prefab "{722CE6FEC39EE896}Prefabs/Weapons/Launchers/RPG22/Launcher_RPG22.et"
+      }
+     }
+    }
+   }
+   ActionsManagerComponent "{5476B36C403D4CC0}" {
+    Enabled 1
+   }
+   RplComponent "{5476B36C54387F41}" {
+    Enabled 1
+   }
+  }
+  coords 2508.021 194 5057.687
+  angles 0 -37.397 0
+ }
+ CDF_2_Ammo {
+  components {
+   SCR_DestructionMultiPhaseComponent "{58F89684469E44B1}" {
+    Enabled 1
+   }
+   SCR_SoundDataComponent "{5C53391603B5CF41}" {
+    Enabled 1
+   }
+   SCR_UniversalInventoryStorageComponent "{5476A2F100DF4EFF}" {
+    Enabled 1
+    MultiSlots {
+     MultiSlotConfiguration "{6B22E11FC7FB88F2}" {
+      SlotTemplate InventoryStorageSlot bandages {
+       Prefab "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FC448E935}" {
+      SlotTemplate InventoryStorageSlot tourn {
+       Prefab "{D70216B1B2889129}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_US_01.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FC5AB7229}" {
+      SlotTemplate InventoryStorageSlot morph {
+       Prefab "{3238FC0BDB67AA78}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01_base.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCA1E7DE9}" {
+      SlotTemplate InventoryStorageSlot grenade {
+       Prefab "{E8F00BF730225B00}Prefabs/Weapons/Grenades/Grenade_M67.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCAD4361B}" {
+      SlotTemplate InventoryStorageSlot smoke {
+       Prefab "{9DB69176CEF0EE97}Prefabs/Weapons/Grenades/Smoke_ANM8HC.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCC3640E9}" {
+      SlotTemplate InventoryStorageSlot ak545 {
+       Prefab "{BBB50A815A2F916C}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Ball.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCCD13C2C}" {
+      SlotTemplate InventoryStorageSlot ak545t {
+       Prefab "{6CDBE8F62BD278D6}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Tracer.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCD851A5F}" {
+      SlotTemplate InventoryStorageSlot pmag {
+       Prefab "{6AC2FD48C0F5E3C6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB212B998}" {
+      SlotTemplate InventoryStorageSlot pmagt {
+       Prefab "{DCBD1BE03A929CF7}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M856_Tracer.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB2AA9A6E}" {
+      SlotTemplate InventoryStorageSlot pk {
+       Prefab "{A6737DA00653A39C}Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_Ball.et"
+      }
+      NumSlots 15
+     }
+     MultiSlotConfiguration "{6B22E11FB326E643}" {
+      SlotTemplate InventoryStorageSlot pkt {
+       Prefab "{BEEA49E27174B224}Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_Tracer.et"
+      }
+      NumSlots 15
+     }
+     MultiSlotConfiguration "{6B22E11FB043269F}" {
+      SlotTemplate InventoryStorageSlot svd {
+       Prefab "{1F9F751F318EBEB0}Prefabs/Weapons/Magazines/Magazine_762x54_SVD_10rnd_7N14.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB7565129}" {
+      SlotTemplate InventoryStorageSlot vog {
+       Prefab "{5375FA7CB1F68573}Prefabs/Weapons/Ammo/Ammo_Grenade_HE_M406.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB7F1B413}" {
+      SlotTemplate InventoryStorageSlot rpg7snar {
+       Prefab "{609E216CBF8D0B68}Prefabs/Weapons/Ammo/Ammo_Rocket_PG7VL.et"
+      }
+      NumSlots 2
+     }
+     MultiSlotConfiguration "{6B22E11FBA03C3C4}" {
+      SlotTemplate InventoryStorageSlot rpo {
+       Prefab "{3F38EE51E904AE5B}Prefabs/Weapons/Launchers/RPOA/Launcher_RPOA.et"
+      }
+     }
+     MultiSlotConfiguration "{6B22E11FBB1A8360}" {
+      SlotTemplate InventoryStorageSlot rpg {
+       Prefab "{722CE6FEC39EE896}Prefabs/Weapons/Launchers/RPG22/Launcher_RPG22.et"
+      }
+     }
+    }
+   }
+   ActionsManagerComponent "{5476B36C403D4CC0}" {
+    Enabled 1
+   }
+   RplComponent "{5476B36C54387F41}" {
+    Enabled 1
+   }
+  }
+  coords 2568.901 194 5064.186
+  angles 0 -30.611 0
+ }
+ CDF_3_Ammo {
+  components {
+   SCR_DestructionMultiPhaseComponent "{58F89684469E44B1}" {
+    Enabled 1
+   }
+   SCR_SoundDataComponent "{5C53391603B5CF41}" {
+    Enabled 1
+   }
+   SCR_UniversalInventoryStorageComponent "{5476A2F100DF4EFF}" {
+    Enabled 1
+    MultiSlots {
+     MultiSlotConfiguration "{6B22E11FC7FB88F2}" {
+      SlotTemplate InventoryStorageSlot bandages {
+       Prefab "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FC448E935}" {
+      SlotTemplate InventoryStorageSlot tourn {
+       Prefab "{D70216B1B2889129}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_US_01.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FC5AB7229}" {
+      SlotTemplate InventoryStorageSlot morph {
+       Prefab "{3238FC0BDB67AA78}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01_base.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCA1E7DE9}" {
+      SlotTemplate InventoryStorageSlot grenade {
+       Prefab "{E8F00BF730225B00}Prefabs/Weapons/Grenades/Grenade_M67.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCAD4361B}" {
+      SlotTemplate InventoryStorageSlot smoke {
+       Prefab "{9DB69176CEF0EE97}Prefabs/Weapons/Grenades/Smoke_ANM8HC.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCC3640E9}" {
+      SlotTemplate InventoryStorageSlot ak545 {
+       Prefab "{BBB50A815A2F916C}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Ball.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCCD13C2C}" {
+      SlotTemplate InventoryStorageSlot ak545t {
+       Prefab "{6CDBE8F62BD278D6}Prefabs/Weapons/Magazines/6l23_plum/Magazine_545x39_plum_AK_30rnd_Tracer.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FCD851A5F}" {
+      SlotTemplate InventoryStorageSlot pmag {
+       Prefab "{6AC2FD48C0F5E3C6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB212B998}" {
+      SlotTemplate InventoryStorageSlot pmagt {
+       Prefab "{DCBD1BE03A929CF7}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M856_Tracer.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB2AA9A6E}" {
+      SlotTemplate InventoryStorageSlot pk {
+       Prefab "{A6737DA00653A39C}Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_Ball.et"
+      }
+      NumSlots 15
+     }
+     MultiSlotConfiguration "{6B22E11FB326E643}" {
+      SlotTemplate InventoryStorageSlot pkt {
+       Prefab "{BEEA49E27174B224}Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_Tracer.et"
+      }
+      NumSlots 15
+     }
+     MultiSlotConfiguration "{6B22E11FB043269F}" {
+      SlotTemplate InventoryStorageSlot svd {
+       Prefab "{1F9F751F318EBEB0}Prefabs/Weapons/Magazines/Magazine_762x54_SVD_10rnd_7N14.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB7565129}" {
+      SlotTemplate InventoryStorageSlot vog {
+       Prefab "{5375FA7CB1F68573}Prefabs/Weapons/Ammo/Ammo_Grenade_HE_M406.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11FB7F1B413}" {
+      SlotTemplate InventoryStorageSlot rpg7snar {
+       Prefab "{609E216CBF8D0B68}Prefabs/Weapons/Ammo/Ammo_Rocket_PG7VL.et"
+      }
+      NumSlots 2
+     }
+     MultiSlotConfiguration "{6B22E11FBA03C3C4}" {
+      SlotTemplate InventoryStorageSlot rpo {
+       Prefab "{3F38EE51E904AE5B}Prefabs/Weapons/Launchers/RPOA/Launcher_RPOA.et"
+      }
+     }
+     MultiSlotConfiguration "{6B22E11FBB1A8360}" {
+      SlotTemplate InventoryStorageSlot rpg {
+       Prefab "{722CE6FEC39EE896}Prefabs/Weapons/Launchers/RPG22/Launcher_RPG22.et"
+      }
+     }
+    }
+   }
+   ActionsManagerComponent "{5476B36C403D4CC0}" {
+    Enabled 1
+   }
+   RplComponent "{5476B36C54387F41}" {
+    Enabled 1
+   }
+  }
+  coords 2604.887 194 5079.387
+  angles 0 56.976 0
+ }
+ CDF_2_Ammo_NSV {
+  components {
+   SCR_DestructionMultiPhaseComponent "{58F89684469E44B1}" {
+    Enabled 1
+   }
+   SCR_SoundDataComponent "{5C53391603B5CF41}" {
+    Enabled 1
+   }
+   SCR_UniversalInventoryStorageComponent "{5476A2F100DF4EFF}" {
+    Enabled 1
+    MultiSlots {
+     MultiSlotConfiguration "{6B22E11EABD15DF3}" {
+      SlotTemplate InventoryStorageSlot nsv {
+       Prefab "{843D9B182BCD2765}Prefabs/Weapons/Magazines/NSV/Box_127x108_NSV_50rnd_4AP_1APIT.et"
+      }
+      NumSlots 10
+     }
+    }
+   }
+   ActionsManagerComponent "{5476B36C403D4CC0}" {
+    Enabled 1
+   }
+   RplComponent "{5476B36C54387F41}" {
+    Enabled 1
+   }
+  }
+  coords 2567.386 194 5063.413
+  angles 0 -30.78 0
+ }
+ US_1_Ammo {
+  components {
+   SCR_DestructionMultiPhaseComponent "{58F89684469E44B1}" {
+    Enabled 1
+   }
+   SCR_SoundDataComponent "{5C53391603B5CF41}" {
+    Enabled 1
+   }
+   SCR_UniversalInventoryStorageComponent "{5476A2F100DF4EFF}" {
+    Enabled 1
+    MultiSlots {
+     MultiSlotConfiguration "{6B22E11DD067A496}" {
+      SlotTemplate InventoryStorageSlot bandages {
+       Prefab "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DD18FCF0C}" {
+      SlotTemplate InventoryStorageSlot tourn {
+       Prefab "{D70216B1B2889129}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_US_01.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DD59E8A45}" {
+      SlotTemplate InventoryStorageSlot mourph {
+       Prefab "{3238FC0BDB67AA78}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01_base.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DC2FDAC9B}" {
+      SlotTemplate InventoryStorageSlot grenade {
+       Prefab "{E8F00BF730225B00}Prefabs/Weapons/Grenades/Grenade_M67.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DC28919D8}" {
+      SlotTemplate InventoryStorageSlot smok {
+       Prefab "{9DB69176CEF0EE97}Prefabs/Weapons/Grenades/Smoke_ANM8HC.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DC0731AFE}" {
+      SlotTemplate InventoryStorageSlot pmag {
+       Prefab "{6AC2FD48C0F5E3C6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DC0182CAD}" {
+      SlotTemplate InventoryStorageSlot pmagt {
+       Prefab "{DCBD1BE03A929CF7}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M856_Tracer.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DC1F35CFA}" {
+      SlotTemplate InventoryStorageSlot m60 {
+       Prefab "{982F5BA41A3738CF}Prefabs/Weapons/Magazines/Box_762x51_M60_100rnd_Ball.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DC18957F9}" {
+      SlotTemplate InventoryStorageSlot m60t {
+       Prefab "{AD8AB93729348C3E}Prefabs/Weapons/Magazines/Box_762x51_M60_100rnd_Tracer.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DC429AEC9}" {
+      SlotTemplate InventoryStorageSlot mk153 {
+       Prefab "{30BFCCBBC986CF50}Prefabs/Weapons/Ammo/Rocket_83mm_MK153_HEDP.et"
+      }
+      NumSlots 2
+     }
+     MultiSlotConfiguration "{6B22E11DCB094FF7}" {
+      SlotTemplate InventoryStorageSlot sr25 {
+       Prefab "{E14E40270E445307}Prefabs/Weapons/Magazines/KAC_SR25/Magazine_762x51_SR25_20rnd_m61_m62.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DCE5BABB6}" {
+      SlotTemplate InventoryStorageSlot rpg {
+       Prefab "{9C5C20FB0E01E64F}Prefabs/Weapons/Launchers/M72/Launcher_M72A3.et"
+      }
+      NumSlots 2
+     }
+    }
+   }
+   ActionsManagerComponent "{5476B36C403D4CC0}" {
+    Enabled 1
+   }
+   RplComponent "{5476B36C54387F41}" {
+    Enabled 1
+   }
+  }
+  coords 3734.585 402.347 6002.878
+  angles 0 -129.329 0
+ }
+ US_2_Ammo {
+  components {
+   SCR_DestructionMultiPhaseComponent "{58F89684469E44B1}" {
+    Enabled 1
+   }
+   SCR_SoundDataComponent "{5C53391603B5CF41}" {
+    Enabled 1
+   }
+   SCR_UniversalInventoryStorageComponent "{5476A2F100DF4EFF}" {
+    Enabled 1
+    MultiSlots {
+     MultiSlotConfiguration "{6B22E11DD067A496}" {
+      SlotTemplate InventoryStorageSlot bandages {
+       Prefab "{A81F501D3EF6F38E}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DD18FCF0C}" {
+      SlotTemplate InventoryStorageSlot tourn {
+       Prefab "{D70216B1B2889129}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_US_01.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DD59E8A45}" {
+      SlotTemplate InventoryStorageSlot mourph {
+       Prefab "{3238FC0BDB67AA78}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01_base.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DC2FDAC9B}" {
+      SlotTemplate InventoryStorageSlot grenade {
+       Prefab "{E8F00BF730225B00}Prefabs/Weapons/Grenades/Grenade_M67.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DC28919D8}" {
+      SlotTemplate InventoryStorageSlot smok {
+       Prefab "{9DB69176CEF0EE97}Prefabs/Weapons/Grenades/Smoke_ANM8HC.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DC0731AFE}" {
+      SlotTemplate InventoryStorageSlot pmag {
+       Prefab "{6AC2FD48C0F5E3C6}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M855.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DC0182CAD}" {
+      SlotTemplate InventoryStorageSlot pmagt {
+       Prefab "{DCBD1BE03A929CF7}Prefabs/Weapons/Magazines/PmagUnwindowed/Magazine_556x45_PMAG_30rnd_M856_Tracer.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DC1F35CFA}" {
+      SlotTemplate InventoryStorageSlot m60 {
+       Prefab "{982F5BA41A3738CF}Prefabs/Weapons/Magazines/Box_762x51_M60_100rnd_Ball.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DC18957F9}" {
+      SlotTemplate InventoryStorageSlot m60t {
+       Prefab "{AD8AB93729348C3E}Prefabs/Weapons/Magazines/Box_762x51_M60_100rnd_Tracer.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DC429AEC9}" {
+      SlotTemplate InventoryStorageSlot mk153 {
+       Prefab "{30BFCCBBC986CF50}Prefabs/Weapons/Ammo/Rocket_83mm_MK153_HEDP.et"
+      }
+      NumSlots 2
+     }
+     MultiSlotConfiguration "{6B22E11DCB094FF7}" {
+      SlotTemplate InventoryStorageSlot sr25 {
+       Prefab "{E14E40270E445307}Prefabs/Weapons/Magazines/KAC_SR25/Magazine_762x51_SR25_20rnd_m61_m62.et"
+      }
+      NumSlots 20
+     }
+     MultiSlotConfiguration "{6B22E11DCE5BABB6}" {
+      SlotTemplate InventoryStorageSlot rpg {
+       Prefab "{9C5C20FB0E01E64F}Prefabs/Weapons/Launchers/M72/Launcher_M72A3.et"
+      }
+     }
+    }
+   }
+   ActionsManagerComponent "{5476B36C403D4CC0}" {
+    Enabled 1
+   }
+   RplComponent "{5476B36C54387F41}" {
+    Enabled 1
+   }
+  }
+  coords 3718.633 400.786 6020.9
+  angles 0 -129.329 0
+ }
+}
+$grp SCR_AIGroup : "{BDB3A23C547D7076}Prefabs/Groups/BLUFOR/Group_CDF_V2.et" {
+ CDF_2 {
+  components {
+   LL_GroupCallsign "{6B1F7EC7950BB6E9}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 3
+   }
+  }
+  coords 2575.597 194 5068.033
+  angles 0 148.647 0
+ }
+ CDF_6 {
+  components {
+   LL_GroupCallsign "{6B1F7EC776C07D93}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 5
+   }
+  }
+  coords 2510.576 194 5058.914
+  angles 0 -34.757 0
+ }
+}
+SCR_AIGroup CDF_4 : "{D1E796DCE8B9FF58}Prefabs/Groups/BLUFOR/Group_CDF_V1.et" {
+ components {
+  LL_GroupCallsign "{6B1F7EC7BA28E491}" {
+   m_iCompany 0
+   m_iPlatoon 1
+   m_iSquad 1
+  }
+ }
+ coords 2487.816 194.125 5099.801
+ angles 0 -130.792 0
+}
+$grp SCR_AIGroup : "{D212806F66C330BF}Prefabs/Groups/BLUFOR/Group_CDF_US.et" {
+ US_1 {
+  components {
+   LL_GroupCallsign "{6B1F7EC76916621F}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 0
+   }
+  }
+  coords 3735.721 402.405 6001.174
+  angles 0 50.993 0
+ }
+ US_2 {
+  components {
+   LL_GroupCallsign "{6B1F7EC7513E0810}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 1
+   }
+  }
+  coords 3719.705 400.932 6019.15
+  angles 0 46.134 0
+ }
+}

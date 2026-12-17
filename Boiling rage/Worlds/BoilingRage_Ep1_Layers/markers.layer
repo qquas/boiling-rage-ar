@@ -1,0 +1,29 @@
+PolylineShapeEntity RedLIne : "{572E4151F14515AC}Prefabs/Map/LL_MapPolyZone.et" {
+ components {
+  LL_MapZoneComponent "{699CA7457093C9DF}" {
+   m_OutlineColor 0.502 0 0 1
+   m_fOutlineWidth 10
+  }
+ }
+ coords 4791.354 339 10220.11
+ Points {
+  ShapePoint "{6B1D618D9CE19FDA}" {
+   Position -95.288 0 3.938
+  }
+  ShapePoint "{6B1D618D847AC6BC}" {
+   Position -64.836 0 -50.528
+  }
+  ShapePoint "{6B1D618D8AA14F95}" {
+   Position 36.029 0 16.519
+  }
+  ShapePoint "{6B1D618D73B0EB1A}" {
+   Position -2.882 -0.003 84.813
+  }
+  ShapePoint "{6B1D618D71C6194D}" {
+   Position -103.243 0.003 21.805
+  }
+  ShapePoint "{6B1D618D7602C4DF}" {
+   Position -94.844 0 3.136
+  }
+ }
+}

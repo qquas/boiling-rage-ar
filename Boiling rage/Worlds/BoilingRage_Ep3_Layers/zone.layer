@@ -1,0 +1,20 @@
+$grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ {
+  coords 7943.562 260.717 14610.881
+ }
+ {
+  coords 7837.268 264.867 14779.164
+ }
+ {
+  coords 8408.417 142.071 4944.965
+ }
+ {
+  coords 2586.248 194 5067.579
+ }
+ {
+  coords 2487.676 194.125 5088.919
+ }
+ {
+  coords 3727.514 402.03 6004.359
+ }
+}

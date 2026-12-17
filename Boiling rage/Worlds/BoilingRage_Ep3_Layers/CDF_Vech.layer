@@ -1,0 +1,151 @@
+Turret CDF_7_AGS : "{0A17C0D659FA2473}Prefabs/Weapons/Tripods/6G10/Tripod_6G10_AGS17.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{6B22E100463A4B7B}" {
+   m_sGroupName "CDF_7"
+  }
+ }
+ coords 2462.989 193.687 5110.679
+ angles 0 86.117 0
+}
+$grp Vehicle : "{2ED080DF6331F96C}Prefabs/Vehicles/Wheeled/M998/M998_Ses_CDF.et" {
+ HMW_CDF5 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "CDF_5"
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "CDF"
+   }
+  }
+  coords 2488.394 194.125 5080.544
+  angles 0 141.097 0
+ }
+ "HMW_CDF2.1" {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "CDF_2"
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "CDF"
+   }
+  }
+  coords 2569.215 194 5053.719
+  angles 0 56.623 0
+ }
+ HMW_CDF3 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "CDF_3"
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "CDF"
+   }
+  }
+  coords 2595.148 194 5075.964
+  angles 0 146.741 0
+ }
+}
+$grp Vehicle : "{35D71FBBC41EF23B}Prefabs/Vehicles/Wheeled/M998/M1025_armed_M2HB_Ses_CDF.et" {
+ "HMW_CDF5.1" {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "CDF_5"
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "CDF"
+   }
+  }
+  coords 2493.501 194.002 5074.522
+  angles 0 141.917 0
+ }
+ HMW_CDF2 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "CDF_2"
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "CDF"
+   }
+  }
+  coords 2575.202 194 5057.756
+  angles 0 56.911 0
+ }
+}
+Vehicle BTR_CDF_4 : "{52441D784D145D52}Prefabs/Vehicles/Wheeled/BTR70/BTR70_Ses_CDF.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "CDF_4"
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "CDF"
+  }
+ }
+ coords 2477.899 194.068 5096.647
+ angles 0 142.036 0
+}
+GenericEntity NSV_CDF2 : "{710697B3C5BE9AB8}Prefabs/Items/Equipment/Tripods/6T7/DeployablePreview_Tripod_6T7_NSV_Optic.et" {
+ coords 2575.066 194 5063.653
+ angles 0 56.81 0
+}
+$grp Vehicle : "{7F0CE77CBE1A1F65}Prefabs/Vehicles/Wheeled/M1240A1_MATV/M1240A1_MATV_Turret_Camo.et" {
+ MATV_US1 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US_1"
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "CDF"
+   }
+  }
+  coords 3746.794 403.117 5991.041
+  angles 0 -39.966 0
+ }
+ "MATV_US1.1" {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US_1"
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "CDF"
+   }
+  }
+  coords 3754.446 403.598 5981.491
+  angles 0 -39.212 0
+ }
+ MATV_US2 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US_2"
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "CDF"
+   }
+  }
+  coords 3718.157 401.819 6005.19
+  angles 0 53.334 0
+ }
+ "MATV_US2.1" {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "US_2"
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "CDF"
+   }
+  }
+  coords 3725.938 401.226 6018.839
+  angles 0 -39.232 0
+ }
+}
+Vehicle ZU_CDF3 : "{FD109F3702AAB392}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_ZU23.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "CDF_3"
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "CDF"
+  }
+ }
+ coords 2598.78 194 5078.876
+ angles 0 145.298 0
+}

@@ -1,0 +1,133 @@
+PolylineShapeEntity PortTrigger {
+ coords 14173.281 -5.889 13267.826
+ Points {
+  ShapePoint "{6B1F4AEBCE795FC9}" {
+   Position 0 -0.009 0
+  }
+  ShapePoint "{6B1F4AEBCE797D85}" {
+   Position -66.551 10.503 -7.605
+  }
+  ShapePoint "{6B1F4AEBB2A6D1A8}" {
+   Position -94.381 12.246 -16.815
+  }
+  ShapePoint "{6B1F4AEBB1D952EC}" {
+   Position -142.327 19.077 -93.737
+  }
+  ShapePoint "{6B1F4AEBB7143E16}" {
+   Position -163.776 19.397 -132.731
+  }
+  ShapePoint "{6B1F4AEBB4F5E241}" {
+   Position -61.907 12.402 -192.255
+  }
+  ShapePoint "{6B1F4AEBB58E7F22}" {
+   Position -14.169 10.233 -234.125
+  }
+  ShapePoint "{6B1F4AEBBBEDF0B4}" {
+   Position -9.763 10.231 -244.22
+  }
+  ShapePoint "{6B1F4AEBB8BD3CA3}" {
+   Position 54.64 11.106 -187.14
+  }
+  ShapePoint "{6B1F4AEBBE2F7372}" {
+   Position 4.95 0.294 2.644
+  }
+ }
+ IsClosed 1
+}
+GenericEntity Trigger : "{0966A23E54B971A6}Prefabs/Triggers/LL_Trigger_ZoneCapture.et" {
+ components {
+  LL_TriggerZoneCapture "{69BB4EC6DDE48C6F}" {
+   m_sMessage "ЧСО захватили порт."
+   m_sZoneEntityName "PortTrigger"
+   m_sZoneDisplayName "Порт"
+   m_sAttackerFaction "CDF"
+   m_sDefenderFaction "CHDKZ"
+   m_aFlagNames {
+    "Flag1"
+    "Flag2"
+    "Flag3"
+    "Flag4"
+   }
+   m_aConditions {
+    LL_TriggerFactionCondition "{69BD22C0D8849EA6}" {
+     m_sFaction "CDF"
+     m_sVersusFaction "CHDKZ"
+    }
+    LL_TriggerFactionCondition "{69BD22C261674367}" {
+     m_sFaction "CDF"
+     m_fVersusMultiplier 0
+    }
+   }
+  }
+ }
+ coords 14154.257 4.381 13150.438
+}
+$grp GenericEntity : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss.et" {
+ CDFCritLoss {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "ЧСО понесли критические потери."
+    m_sFactionKey "CDF"
+    m_iThreshold 5
+   }
+  }
+  coords 14215.552 0.533 13164.283
+ }
+ CHDKZCritLoss {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "ЧДКЗ понесло критические потери."
+    m_sFactionKey "CHDKZ"
+    m_iThreshold 5
+   }
+  }
+  coords 14271.618 75.184 13187.464
+ }
+}
+GenericEntity missiontimer : "{41A08F78A490DA42}Prefabs/Triggers/LL_Trigger_MissionEndTimer.et" {
+ components {
+  LL_TriggerMissionEndTimer "{69BD22C4CE5A4300}" {
+   m_sMessage "ЧСО не смогли захватить порт."
+   m_iSeconds 4800
+  }
+ }
+ coords 14128.438 4.747 13144.298
+}
+$grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et" {
+ CDFSupermacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "ЧСО получили численное превосходство над ЧДКЗ."
+    m_sFactionKey "CDF"
+    m_sVersusFaction "CHDKZ"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 14272.209 74.851 13187.485
+ }
+ CHDKZSupermacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "ЧДКЗ получило численное превосходство над ЧСО."
+    m_sFactionKey "CHDKZ"
+    m_sVersusFaction "CDF"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 14215.202 17.486 13165.675
+ }
+}
+$grp GenericEntity : "{8C5EB89AA51483A4}Prefabs/Structures/Military/Flags/FlagPole_02/LL_FlagPole.et" {
+ Flag1 {
+  coords 14082.254 27.366 13157.813
+ }
+ Flag2 {
+  coords 14089.774 27.377 13106.149
+ }
+ Flag3 {
+  coords 14163.303 15.789 13105.349
+ }
+ Flag4 {
+  coords 14181.966 15.789 13115.661
+ }
+}

@@ -1,0 +1,99 @@
+$grp PolylineShapeEntity : "{572E4151F14515AC}Prefabs/Map/LL_MapPolyZone.et" {
+ RedLine {
+  components {
+   LL_MapZoneComponent "{699CA7457093C9DF}" {
+    m_FillColor 0.502 0 0 1
+    m_fOutlineWidth 10
+   }
+  }
+  coords 8.745 301.325 7675.83
+  Points {
+   ShapePoint "{6B2316EDD7AF4808}" {
+    Position 3.311 19.557 633.448
+   }
+   ShapePoint "{6B2316EDDA9253F8}" {
+    Position 2507.954 28.47 464.759
+   }
+   ShapePoint "{6B2316EDDB88441E}" {
+    Position 3250.9 18.687 -11.038
+   }
+   ShapePoint "{6B2316EDCCC7B9BC}" {
+    Position 4023.888 -2.609 -549.987
+   }
+   ShapePoint "{6B2316EDB020B568}" {
+    Position 5772.144 -105.049 -1786.719
+   }
+   ShapePoint "{6B2316EDB5B3D1AA}" {
+    Position 5901.893 -104.063 -1866.791
+   }
+   ShapePoint "{6B2316EDB91DDEE9}" {
+    Position 5708.292 -193.311 -3229.33
+   }
+   ShapePoint "{6B2316EDA2712CBE}" {
+    Position 5677.515 -199.302 -3264.701
+   }
+   ShapePoint "{6B2316EDA217B513}" {
+    Position 5662.799 -207.571 -3385.179
+   }
+   ShapePoint "{6B2316EDA11458CF}" {
+    Position 5666.991 -211.893 -3443.587
+   }
+   ShapePoint "{6B2316EDA18AB2AA}" {
+    Position 5708.596 -213.312 -3507.986
+   }
+   ShapePoint "{6B2316EDA74EC5FA}" {
+    Position 6296.084 -270.67 -4416.737
+   }
+   ShapePoint "{6B2316EDA5D5675D}" {
+    Position 6885.929 -295.338 -5364.35
+   }
+   ShapePoint "{6B2316EDA973B1B3}" {
+    Position 6960.081 -308.888 -5590.034
+   }
+  }
+ }
+ Railway {
+  components {
+   LL_MapZoneComponent "{699CA7457093C9DF}" {
+    m_FillColor 0 0.502 0.125 1
+    m_fOutlineWidth 7
+   }
+  }
+  coords 2486.122 187.835 5150.881
+  Points {
+   ShapePoint "{6B2316ED5FD450C2}" {
+    Position -46.547 2.25 -20.959
+   }
+   ShapePoint "{6B2316ED5C6A6CF0}" {
+    Position -44.855 3.85 -40.795
+   }
+   ShapePoint "{6B2316ED5CFB7D19}" {
+    Position -41.255 4.026 -52.826
+   }
+   ShapePoint "{6B2316ED5CAC2FDF}" {
+    Position -36.328 4.556 -64.854
+   }
+   ShapePoint "{6B2316ED5D542418}" {
+    Position -30.36 5.226 -75.182
+   }
+   ShapePoint "{6B2316ED5D01CED6}" {
+    Position -22.872 5.19 -85.009
+   }
+   ShapePoint "{6B2316ED47582EB4}" {
+    Position 15.416 6.165 -132.515
+   }
+   ShapePoint "{6B2316ED4C7EF383}" {
+    Position 67.641 6.164 -90.769
+   }
+   ShapePoint "{6B2316ED3207D214}" {
+    Position 0.139 -0.051 -2.405
+   }
+   ShapePoint "{6B2316ED3675161E}" {
+    Position -45.351 -0.145 -7.412
+   }
+   ShapePoint "{6B2316ED3BEE0E79}" {
+    Position -46.558 2.242 -20.915
+   }
+  }
+ }
+}

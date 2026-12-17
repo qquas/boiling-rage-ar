@@ -1,0 +1,134 @@
+PolylineShapeEntity Airfield {
+ coords 4689.918 339 10241.624
+ Points {
+  ShapePoint "{6B1D6180CD7620BD}" {
+   Position -1.198 0 0.664
+  }
+  ShapePoint "{6B1D6180BCBD3C59}" {
+   Position 5.349 0 4.859
+  }
+  ShapePoint "{6B1D6180966B23DF}" {
+   Position 98.392 0 62.88
+  }
+  ShapePoint "{6B1D61809B8F5284}" {
+   Position 135.326 0 -0.834
+  }
+  ShapePoint "{6B1D61809999F8E0}" {
+   Position 29.399 -0.002 -60.022
+  }
+  ShapePoint "{6B1D61809CA9634D}" {
+   Position -2.042 0 -0.028
+  }
+  ShapePoint "{6B1D6180CD7687EE}" {
+   Position 4.833 0 4.506
+  }
+ }
+ IsClosed 1
+}
+GenericEntity AirfieldCapture : "{0966A23E54B971A6}Prefabs/Triggers/LL_Trigger_ZoneCapture.et" {
+ components {
+  LL_TriggerZoneCapture "{69BB4EC6DDE48C6F}" {
+   m_bBroadcastMessage 0
+   m_sMessage "Войска ЧДКЗ захватили аэродром."
+   m_sZoneEntityName "Airfield"
+   m_sZoneDisplayName "Аэродром "
+   m_sAttackerFaction "CHDKZ"
+   m_sDefenderFaction "CDF"
+   m_aFlagNames {
+    "Flag1"
+    "Flag2"
+   }
+   m_aConditions {
+    LL_TriggerFactionCondition "{69BD22C0D8849EA6}" {
+     m_sFaction "CHDKZ"
+     m_sVersusFaction "CDF"
+    }
+    LL_TriggerFactionCondition "{69BD22C261674367}" {
+     m_sFaction "CHDKZ"
+     m_fVersusMultiplier 0
+    }
+   }
+  }
+ }
+ coords 4774.29 339 10246.195
+}
+$grp GenericEntity : "{2808BD90796C1E4E}Prefabs/Triggers/LL_Trigger_CriticalLoss.et" {
+ CDFLoss {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Чернорусские силы обороны понесли критические потери."
+    m_sFactionKey "CDF"
+    m_iThreshold 5
+   }
+  }
+  coords 4760.663 339 10251.376
+ }
+ CHDKZLoss {
+  components {
+   LL_TriggerCriticalLoss "{69BD22C250937F93}" {
+    m_sMessage "Войска ЧДКЗ понесли критические потери."
+    m_sFactionKey "CHDKZ"
+    m_iThreshold 5
+   }
+  }
+  coords 4772.928 339 10204.462
+ }
+}
+GenericEntity AirfieldContest : "{2B3F9CB67479CFE7}Prefabs/Triggers/LL_Trigger_ZoneContest.et" {
+ components {
+  LL_TriggerZoneContest "{6A0F2E564940880E}" {
+   m_bBroadcastMessage 0
+   m_sAttackerFaction "CHDKZ"
+   m_sDefenderFaction "CDF"
+   m_aFlagNames {
+    "Flag_1"
+    "Flag_2"
+   }
+   m_fStatPoints 20
+   m_fStatMaxPerPlayer 2
+   m_fCaptureSeconds 60
+  }
+ }
+ coords 4774.579 339 10225.104
+}
+$grp GenericEntity : "{5C5FB5572DDBB20C}Prefabs/Triggers/LL_Trigger_Supremacy.et" {
+ CDFSupermacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "ЧСО получили численное превосходство над войсками ЧКДЗ."
+    m_sFactionKey "CDF"
+    m_sVersusFaction "CHDKZ"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 4770.996 339 10248.265
+ }
+ CHDKZSupermacy {
+  components {
+   LL_TriggerSupremacy "{6A1CE475F3AA0C1C}" {
+    m_sMessage "ЧДКЗ получило численное превосходство над войсками ЧСО."
+    m_sFactionKey "CHDKZ"
+    m_sVersusFaction "CDF"
+    m_fSupremacyRatio 4
+   }
+  }
+  coords 4790.383 339 10208.246
+ }
+}
+$grp GenericEntity : "{8C5EB89AA51483A4}Prefabs/Structures/Military/Flags/FlagPole_02/LL_FlagPole.et" {
+ Flag1 {
+  coords 4783.288 357.286 10249.422
+ }
+ Flag2 {
+  coords 4718.503 351.619 10217.809
+ }
+}
+GenericEntity MissionTimer : "{DACC0D89EF896549}Prefabs/Triggers/LL_Trigger_TimedMessage.et" {
+ components {
+  LL_TriggerTimedMessage "{6A1F470EA4F371AC}" {
+   m_sMessage "Атакующая сторона не успела выполнить задачу в отведённое время."
+   m_iSeconds 4800
+  }
+ }
+ coords 4773.196 339 10247.593
+}

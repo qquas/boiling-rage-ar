@@ -1,0 +1,110 @@
+$grp SCR_AIGroup : "{582FEEC55898E71D}Prefabs/Groups/BLUFOR/Group_CDF_V3.et" {
+ CDF_5 {
+  components {
+   LL_GroupCallsign "{6B1D2D533680D7BE}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 0
+   }
+  }
+  coords 4838.556 339 10247.549
+  angles 0 151.617 0
+ }
+ {
+  components {
+   LL_GroupCallsign "{6B1D2D5320219D0E}" {
+    m_iCompany 0
+    m_iPlatoon 2
+    m_iSquad 1
+   }
+  }
+  coords 4856.137 339 10257.377
+  angles 0 152.399 0
+ }
+}
+$grp SCR_AIGroup : "{BDB3A23C547D7076}Prefabs/Groups/BLUFOR/Group_CDF_V2.et" {
+ CDF_2 {
+  components {
+   LL_GroupCallsign "{6B1D2D5487F7B120}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 2
+   }
+  }
+  coords 4745.943 338.945 10240.946
+  angles -1.267 60.846 -0.011
+ }
+ C_1 {
+  components {
+   LL_GroupCallsign "{6B1D2D54719803EE}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 3
+   }
+  }
+  coords 4733.631 339 10263.174
+  angles 0 60.362 0
+ }
+ CDF_4 {
+  components {
+   LL_GroupCallsign "{6B1EDB288F1929B1}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 4
+   }
+  }
+  coords 4810.92 337.154 10214.023
+  angles 0 -117.606 0
+ }
+}
+$grp SCR_AIGroup : "{D1E796DCE8B9FF58}Prefabs/Groups/BLUFOR/Group_CDF_V1.et" {
+ CDF_3 {
+  components {
+   LL_GroupCallsign "{6B1D2D5571FF3E08}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 1
+   }
+  }
+  coords 4762.31 339 10212.019
+  angles 0 61.14 0
+ }
+ CDF_HQ {
+  components {
+   LL_GroupCallsign "{6B1EDB260C6EC911}" {
+    m_iCompany 0
+    m_iPlatoon 1
+    m_iSquad 0
+   }
+  }
+  coords 4773.598 339 10250.8
+  angles 0 -154.514 0
+  m_aUnitPrefabSlots {
+   "{CFCEA25D75E8250B}Prefabs/Characters/Factions/BLUFOR/CDF/Character_CDF_SL.et"
+  }
+ }
+}
+$grp SCR_AIGroup : "{D212806F66C330BF}Prefabs/Groups/BLUFOR/Group_CDF_US.et" {
+ US_1 {
+  components {
+   LL_GroupCallsign "{6B1D2D54637D3D42}" {
+    m_iCompany 0
+    m_iPlatoon 3
+    m_iSquad 1
+   }
+  }
+  coords 4066.736 361.625 11617.35
+  angles 0 20.57 0
+ }
+ US_2 {
+  components {
+   LL_GroupCallsign "{6B1D2D546970F93D}" {
+    m_iCompany 0
+    m_iPlatoon 3
+    m_iSquad 0
+   }
+  }
+  coords 4025.592 361.624 11634.59
+  angles 0 21.241 0
+ }
+}

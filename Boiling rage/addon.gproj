@@ -1,0 +1,24 @@
+GameProject {
+ ID "Boilingrage"
+ GUID "6B1D2346192A545A"
+ TITLE "Boiling rage"
+ Dependencies {
+  "6B1137DB6188B722" "67350654558A9C3D" "58D0FB3206B6F859" "665D1AA55B5D8076" "699319AAA5BFC57F" "5C9AD9EF76F6B5EA" "629B2BA37EFFD577" "64900A5A31F5DCB5" "69FF2C2B633BBC25" ""
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+  GameProjectConfig Xbox {
+  }
+ }
+}

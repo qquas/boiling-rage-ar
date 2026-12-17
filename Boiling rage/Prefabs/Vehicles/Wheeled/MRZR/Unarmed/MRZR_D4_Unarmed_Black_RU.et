@@ -1,0 +1,84 @@
+Vehicle : "{DA7CF11F1BD23125}Prefabs/Vehicles/Wheeled/MRZR/Unarmed/MRZR_D4_Unarmed_Olive.et" {
+ ID "44EC665ABD2FF04B"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6B1ECAEA327CFE1A}" {
+     SourceMaterial "MRZR_body"
+     AssignedMaterial "{60FCCED9FF184A82}Assets/Vehicles/Wheeled/MRZR/Data/MRZR_Body_Black.emat"
+    }
+    MaterialAssignClass "{6B1ECAEA327CFE15}" {
+     SourceMaterial "MRZR_seats"
+     AssignedMaterial "{59D6923EA733A2EF}Assets/Vehicles/Wheeled/MRZR/Data/MRZR_Seats_Black.emat"
+    }
+   }
+  }
+  SCR_BaseCompartmentManagerComponent "{20FB66C5DCB8DF72}" {
+   CompartmentSlots {
+    PilotCompartmentSlot PilotCompartment {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{59BA9CCCC70DA791}" {
+      m_sDefaultOccupantPrefab "{5811F02495F6810E}Prefabs/Characters/Factions/OPFOR/USSR_Army/Spetsnaz/Character_USSR_SF_SL.et"
+     }
+    }
+    CargoCompartmentSlot passenger_r01 {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{651C5520796A31A6}" {
+      m_sDefaultOccupantPrefab "{B6A2736A7201DD23}Prefabs/Characters/Factions/OPFOR/USSR_Army/Spetsnaz/Character_USSR_SF_RTO.et"
+     }
+    }
+    CargoCompartmentSlot passenger_l02 {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{651C53F0EFFA7AD2}" {
+      m_sDefaultOccupantPrefab "{0B8AC0C3C447F90E}Prefabs/Characters/Factions/OPFOR/USSR_Army/Spetsnaz/Character_USSR_SF_LMG.et"
+     }
+    }
+    CargoCompartmentSlot passenger_r02 {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{651C53F0E30EB81C}" {
+      m_sDefaultOccupantPrefab "{ADB43E67E3766CE7}Prefabs/Characters/Factions/OPFOR/USSR_Army/Spetsnaz/Character_USSR_SF_Sharpshooter.et"
+     }
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    m_Image "{EA4834AD7CD0E685}UI/Textures/EditorPreviews/Vehicles/Wheeled/MRZR/MRZR_D4_Unarmed_Black.edds"
+    m_sFaction "USSR"
+    m_aAutoLabels {
+     FACTION_USSR SIZE_M VEHICLE_CAR
+    }
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "USSR"
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_WheelSlotInfo Wheel_l01 {
+     Prefab "{A8D9C7E78FA9D104}Prefabs/Vehicles/Wheeled/MRZR/VehParts/Wheels/MRZR_D4_Wheel_Left_01_Black.et"
+    }
+    SCR_WheelSlotInfo Wheel_r01 {
+     Prefab "{EF242E8C0A5D59F2}Prefabs/Vehicles/Wheeled/MRZR/VehParts/Wheels/MRZR_D4_Wheel_Right_01_Black.et"
+    }
+    SCR_WheelSlotInfo Wheel_l02 {
+     Prefab "{A8D9C7E78FA9D104}Prefabs/Vehicles/Wheeled/MRZR/VehParts/Wheels/MRZR_D4_Wheel_Left_01_Black.et"
+    }
+    SCR_WheelSlotInfo Wheel_r02 {
+     Prefab "{EF242E8C0A5D59F2}Prefabs/Vehicles/Wheeled/MRZR/VehParts/Wheels/MRZR_D4_Wheel_Right_01_Black.et"
+    }
+    EntitySlotInfo SpareHolder {
+     Prefab "{8BA3013E28EF2233}Prefabs/Vehicles/Wheeled/MRZR/VehParts/MRZR_Spare_Holder_Black.et"
+    }
+    EntitySlotInfo CamoNet {
+     Prefab "{FCB078BC2525CF13}Prefabs/Vehicles/Wheeled/MRZR/VehParts/MRZR_CamoNet_Black.et"
+    }
+   }
+  }
+  SCR_VehicleInventoryStorageManagerComponent "{591056FA3B752FE6}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{6B1ECAEFF5125D6B}" {
+     PrefabsToSpawn {
+      "{0C0C7CA84D280C5E}Prefabs/Weapons/Rifles/AK74M/Rifle_AK74M_b10m_b19n_b33_b9m_pt1_rk3_rk2.et"
+     }
+    }
+   }
+  }
+ }
+}

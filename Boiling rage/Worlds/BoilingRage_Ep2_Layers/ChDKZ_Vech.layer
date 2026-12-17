@@ -1,0 +1,181 @@
+Vehicle BTR : "{160E1EDDBFFF8CFD}Prefabs/Vehicles/Wheeled/BTR70/BTR70_Ses_ChDKZ.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+   m_sGroupName "ChDKZ_1"
+  }
+  SCR_UniversalInventoryStorageComponent "{59168B38F20DFF74}" {
+   MultiSlots {
+    MultiSlotConfiguration "{687924941DA9ED69}" {
+     SlotTemplate InventoryStorageSlot RPG22 {
+      Prefab "{96D50C517223BF9E}Prefabs/Items/Equipment/Radios/Radio_R107M_CHDKZ.et"
+     }
+    }
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "CHDKZ"
+  }
+ }
+ coords 14111.509 8.122 13121.236
+ angles 0 -20.131 0
+}
+$grp Vehicle : "{1B416443AC87C8C2}Prefabs/Vehicles/Wheeled/V2101/V2101_darkRed.et" {
+ VZ_2 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "ChDKZ_2"
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "CHDKZ"
+   }
+  }
+  coords 13952.785 18.469 13255.303
+  angles 0 -55.63 0
+ }
+ VZ_3 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "ChDKZ_3"
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "CHDKZ"
+   }
+  }
+  coords 13921.171 18.845 13187.603
+  angles 0 -60.162 0
+ }
+ VZ_5 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "CHDKZ_4"
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "CHDKZ"
+   }
+  }
+  coords 13981.97 15.443 13151.579
+  angles 0 -61.107 0
+ }
+ VZ_4 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "CHDKZ_4"
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "CHDKZ"
+   }
+  }
+  coords 13977.426 15.854 13153.893
+  angles 0 -59.658 0
+ }
+}
+$grp Turret : "{3EA26CFD7A202636}Prefabs/Weapons/Tripods/6T7/Tripod_6T7_NSV_SPP.et" {
+ NSV_3 {
+  components {
+   LL_VehicleSquadLinkComponent "{6B1F2E98673D9A18}" {
+    m_sGroupName "ChDKZ_3"
+   }
+  }
+  coords 13917.825 18.932 13185.651
+  angles 0 -58.703 0
+ }
+ NSV_2 {
+  components {
+   LL_VehicleSquadLinkComponent "{6B1F2E9887652541}" {
+    m_sGroupName "ChDKZ_2"
+   }
+   SCR_VehicleFactionAffiliationComponent "{59107AF83E654ABA}" {
+    "faction affiliation" "CHDKZ"
+   }
+  }
+  coords 13959.362 18.328 13254.354
+  angles 0 -54.227 0
+ }
+}
+$grp Vehicle : "{6CC21EBAB10F2A89}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_uncovered_Ses_ChDKZ.et" {
+ UAZ_3 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "ChDKZ_3"
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "CHDKZ"
+   }
+  }
+  coords 13917.209 19.004 13190.02
+  angles 0 -59.165 0
+ }
+ UAZ_2 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "ChDKZ_2"
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "CHDKZ"
+   }
+  }
+  coords 13958.46 18.288 13250.885
+  angles 0 -54.094 0
+ }
+}
+Turret AGS_7 : "{BC52FAAFB89D51AA}Prefabs/Weapons/Tripods/6G10/Tripod_6G10_AGS17_PAG17.et" {
+ components {
+  LL_VehicleSquadLinkComponent "{6B1F2E98A1634CE5}" {
+   m_sGroupName "ChDKZ_7"
+  }
+  SCR_VehicleFactionAffiliationComponent "{59107AF83E654ABA}" {
+   "faction affiliation" "CHDKZ"
+  }
+ }
+ coords 13919.023 19.334 13146.789
+ angles 0 29.458 0
+}
+$grp Vehicle : "{D768882A4BA33526}Prefabs/Vehicles/Wheeled/MRZR/Unarmed/MRZR_D4_Unarmed_Black.et" {
+ spn {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "RU_1"
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "CHDKZ"
+   }
+  }
+  coords 13514.202 17.985 14016.758
+  angles 0 17.865 0
+ }
+ spn_3 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "RU_1"
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "CHDKZ"
+   }
+  }
+  coords 13516.437 17.932 14021.909
+  angles 0 25.152 0
+ }
+ snp_1 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "RU_2"
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "CHDKZ"
+   }
+  }
+  coords 13579.352 14.974 14060.354
+  angles 0 0.682 0
+ }
+ spn_2 {
+  components {
+   LL_VehicleSquadLinkComponent "{69A2BAB93BE1FBF2}" {
+    m_sGroupName "RU_2"
+   }
+   SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+    "faction affiliation" "CHDKZ"
+   }
+  }
+  coords 13579.165 14.758 14052.251
+ }
+}

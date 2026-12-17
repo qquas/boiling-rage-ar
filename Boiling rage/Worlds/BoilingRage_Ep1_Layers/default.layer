@@ -1,0 +1,57 @@
+SCR_MapEntity MapEntity : "{731564B66F91B107}Prefabs/World/Game/MapEntity.et" {
+ coords 7680.001 269.312 11524.001
+ "Map Geometry Data" "{D7BDB57563289496}Worlds/MapData/ChernarusA2.topo"
+ "Satellite background image" "{096230E40A49DAC9}Worlds/MapData/ChernarusMinusMap.edds"
+ {
+  CommentEntity {
+   coords 0 1 0
+   m_Comment "MapEntity: "\
+   "Set up map textures"
+   m_Color 0 0 0
+   m_FaceCamera 1
+   m_TextBackground 1
+   m_BackgroundColor 1 0.6 0
+   m_BackgroundTransparency 0
+  }
+ }
+}
+SCR_AIWorld SCR_AIWorld : "{E0A05C76552E7F58}Prefabs/AI/SCR_AIWorld.et" {
+ coords 7680.001 269.219 11523.001
+ {
+  CommentEntity {
+   coords 0 1 0
+   m_Comment "SCR_AIWorld: "\
+   "Configure navigation mesh"
+   m_Color 0 0 0
+   m_FaceCamera 1
+   m_TextBackground 1
+   m_BackgroundColor 1 0.6 0
+   m_BackgroundTransparency 0
+  }
+ }
+}
+PerceptionManager PerceptionManager : "{028DAEAD63E056BE}Prefabs/World/Game/PerceptionManager.et" {
+ coords 7680.001 269.125 11522.001
+}
+LL_GameModeCoop LL_GameMode_Lobby1 : "{E270881FCEBB1B99}Prefabs/MP/Modes/Editor/LL_GameMode_Lobby.et" {
+ coords 7680.246 269.313 11524.197
+ m_iFreezeTime 300000
+ m_bHardFreezeEnabled 1
+}
+$grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ {
+  coords 4801.411 344.163 10246.876
+ }
+ {
+  coords 4051.882 361.625 11624.7
+ }
+ {
+  coords 11429.849 67.129 6594.572
+ }
+ {
+  coords 8539.208 204.133 13978.964
+ }
+ {
+  coords 11262.158 76.957 6590.431
+ }
+}
