@@ -3,6 +3,9 @@ Turret CDF_7_AGS : "{0A17C0D659FA2473}Prefabs/Weapons/Tripods/6G10/Tripod_6G10_A
   LL_VehicleSquadLinkComponent "{6B22E100463A4B7B}" {
    m_sGroupName "CDF_7"
   }
+  SCR_VehicleFactionAffiliationComponent "{59107AF83E654ABA}" {
+   "faction affiliation" "CDF"
+  }
  }
  coords 2462.989 193.687 5110.679
  angles 0 86.117 0

@@ -1,49 +1,126 @@
 $grp SCR_AIGroup : "{3F4E59D25508E595}Prefabs/Groups/OPFOR/Group_CHDKZ_V2.et" {
  CHDKZ_4 {
+  components {
+   LL_GroupCallsign "{6B2316E6FB64E743}" {
+    m_iCompany 1
+    m_iPlatoon 1
+    m_iSquad 0
+   }
+  }
   coords 7789.715 266.009 14781.037
   angles 0 35.223 0
  }
  CHDKZ_5 {
+  components {
+   LL_GroupCallsign "{6B2316E6E2CED2A0}" {
+    m_iCompany 1
+    m_iPlatoon 1
+    m_iSquad 1
+   }
+  }
   coords 7805.557 265.275 14767.568
   angles 0 34.794 0
  }
 }
 $grp SCR_AIGroup : "{50EF7B8167B6A55C}Prefabs/Groups/OPFOR/Group_CHDKZ_RU.et" {
  RU_1 {
+  components {
+   LL_GroupCallsign "{6B2316E45CA2BF91}" {
+    m_iCompany 2
+    m_iPlatoon 1
+    m_iSquad 0
+   }
+  }
   coords 8427.493 139.648 4938.974
   angles 0 -179.426 0
  }
  RU_2 {
+  components {
+   LL_GroupCallsign "{6B2316E44BD1DA7D}" {
+    m_iCompany 2
+    m_iPlatoon 1
+    m_iSquad 1
+   }
+  }
   coords 8393.04 140.094 4931.865
  }
 }
 $grp SCR_AIGroup : "{531A6D32E9CC6ABB}Prefabs/Groups/OPFOR/Group_CHDKZ_V1.et" {
  CHDKZ_2 {
+  components {
+   LL_GroupCallsign "{6B2316E7014E2455}" {
+    m_iCompany 0
+    m_iPlatoon 0
+    m_iSquad 1
+   }
+  }
   coords 7994.287 260.969 14648.99
   angles 0 -91.902 0
  }
  CHDKZ_3 {
+  components {
+   LL_GroupCallsign "{6B2316E70CF8BA7A}" {
+    m_iCompany 0
+    m_iPlatoon 0
+    m_iSquad 2
+   }
+  }
   coords 7976.456 260.375 14607.905
   angles 0 -2.3 0
  }
  CHDKZ_7 {
+  components {
+   LL_GroupCallsign "{6B2316E6C99439EF}" {
+    m_iCompany 1
+    m_iPlatoon 1
+    m_iSquad 3
+   }
+  }
   coords 7870.729 263.301 14779.436
   angles 0 -167.027 0
  }
 }
 $grp SCR_AIGroup : "{839786E246153161}Prefabs/Groups/OPFOR/Group_CHDKZ_Minomet.et" {
  CHDKZ_8 {
+  components {
+   LL_GroupCallsign "{6B2316E6A4FE834A}" {
+    m_iCompany 3
+    m_iPlatoon 1
+    m_iSquad 0
+   }
+  }
   coords 7945.174 260.794 14608.198
  }
  CHDKZ_9 {
+  components {
+   LL_GroupCallsign "{6B2316E6AC7D289D}" {
+    m_iCompany 3
+    m_iPlatoon 1
+    m_iSquad 1
+   }
+  }
   coords 7960.201 261.9 14665.625
   angles 0 -173.838 0
  }
 }
 SCR_AIGroup CHDKZ_1 : "{B1328255B92FB965}Prefabs/Groups/OPFOR/Group_CHDKZ_HQ.et" {
+ components {
+  LL_GroupCallsign "{6B2316E73B206359}" {
+   m_iCompany 0
+   m_iPlatoon 0
+   m_iSquad 0
+  }
+ }
  coords 7927.993 261.062 14608.421
 }
 SCR_AIGroup CHDKZ_6 : "{DAD2152B59ED72FE}Prefabs/Groups/OPFOR/Group_CHDKZ_V3.et" {
+ components {
+  LL_GroupCallsign "{6B2316E6E70E9138}" {
+   m_iCompany 1
+   m_iPlatoon 1
+   m_iSquad 2
+  }
+ }
  coords 7843.036 264.873 14786.982
  angles 0 -163.579 0
  m_aUnitPrefabSlots +{

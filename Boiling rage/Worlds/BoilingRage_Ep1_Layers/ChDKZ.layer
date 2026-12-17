@@ -1,8 +1,8 @@
 SCR_AIGroup ChDKZ_5 : "{3F4E59D25508E595}Prefabs/Groups/OPFOR/Group_CHDKZ_V2.et" {
  components {
   LL_GroupCallsign "{6B1D2D5B9165B204}" {
-   m_iCompany 0
-   m_iPlatoon 2
+   m_iCompany 1
+   m_iPlatoon 1
    m_iSquad 1
   }
  }
@@ -13,8 +13,8 @@ $grp SCR_AIGroup : "{50EF7B8167B6A55C}Prefabs/Groups/OPFOR/Group_CHDKZ_RU.et" {
  RU_1 {
   components {
    LL_GroupCallsign "{6B1D2D5F75EC1D23}" {
-    m_iCompany 0
-    m_iPlatoon 3
+    m_iCompany 2
+    m_iPlatoon 1
     m_iSquad 0
    }
   }
@@ -24,8 +24,8 @@ $grp SCR_AIGroup : "{50EF7B8167B6A55C}Prefabs/Groups/OPFOR/Group_CHDKZ_RU.et" {
  RU_2 {
   components {
    LL_GroupCallsign "{6B1D2D5F7C2AA495}" {
-    m_iCompany 0
-    m_iPlatoon 3
+    m_iCompany 2
+    m_iPlatoon 1
     m_iSquad 1
    }
   }
@@ -38,7 +38,7 @@ $grp SCR_AIGroup : "{531A6D32E9CC6ABB}Prefabs/Groups/OPFOR/Group_CHDKZ_V1.et" {
   components {
    LL_GroupCallsign "{6B1D2D5BCEF6E15B}" {
     m_iCompany 0
-    m_iPlatoon 1
+    m_iPlatoon 0
     m_iSquad 1
    }
   }
@@ -49,7 +49,7 @@ $grp SCR_AIGroup : "{531A6D32E9CC6ABB}Prefabs/Groups/OPFOR/Group_CHDKZ_V1.et" {
   components {
    LL_GroupCallsign "{6B1D2D5BB7199B11}" {
     m_iCompany 0
-    m_iPlatoon 1
+    m_iPlatoon 0
     m_iSquad 2
    }
   }
@@ -59,9 +59,9 @@ $grp SCR_AIGroup : "{531A6D32E9CC6ABB}Prefabs/Groups/OPFOR/Group_CHDKZ_V1.et" {
  ChDKZ_4 {
   components {
    LL_GroupCallsign "{6B1D2D5BBEF91579}" {
-    m_iCompany 0
+    m_iCompany 1
     m_iPlatoon 1
-    m_iSquad 3
+    m_iSquad 0
    }
   }
   coords 11492.921 66.969 6597.025
@@ -72,8 +72,8 @@ $grp SCR_AIGroup : "{839786E246153161}Prefabs/Groups/OPFOR/Group_CHDKZ_Minomet.e
  ChDKZ_8 {
   components {
    LL_GroupCallsign "{6B1EDB29D60DCB95}" {
-    m_iCompany 0
-    m_iPlatoon 4
+    m_iCompany 2
+    m_iPlatoon 2
     m_iSquad 0
    }
   }
@@ -86,8 +86,8 @@ $grp SCR_AIGroup : "{839786E246153161}Prefabs/Groups/OPFOR/Group_CHDKZ_Minomet.e
  ChDKZ_9 {
   components {
    LL_GroupCallsign "{6B1EDB29DDA733A2}" {
-    m_iCompany 0
-    m_iPlatoon 4
+    m_iCompany 2
+    m_iPlatoon 2
     m_iSquad 1
    }
   }
@@ -117,8 +117,8 @@ $grp SCR_AIGroup : "{DAD2152B59ED72FE}Prefabs/Groups/OPFOR/Group_CHDKZ_V3.et" {
  ChDKZ_6 {
   components {
    LL_GroupCallsign "{6B1D2D5B9C458E4C}" {
-    m_iCompany 0
-    m_iPlatoon 2
+    m_iCompany 1
+    m_iPlatoon 1
     m_iSquad 2
    }
   }
@@ -128,8 +128,8 @@ $grp SCR_AIGroup : "{DAD2152B59ED72FE}Prefabs/Groups/OPFOR/Group_CHDKZ_V3.et" {
  ChDKZ_7 {
   components {
    LL_GroupCallsign "{6B1D2D5B8F3D0D86}" {
-    m_iCompany 0
-    m_iPlatoon 2
+    m_iCompany 1
+    m_iPlatoon 1
     m_iSquad 3
    }
   }
